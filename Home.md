@@ -9,3 +9,6 @@
 ## 기타 툴
 - [Tables Generator](https://www.tablesgenerator.com/markdown_tables)
   * 마크다운형식의 테이블을 간편하게 작성하게 도와주는 툴
+- spotless
+  * 자동으로 포맷팅 해주는 툴
+  * [참고기사](https://medium.com/@mmessell/apply-spotless-formatting-with-git-pre-commit-hook-1c484ea68c34)
